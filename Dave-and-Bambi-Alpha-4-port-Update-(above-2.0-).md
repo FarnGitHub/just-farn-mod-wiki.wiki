@@ -6,6 +6,6 @@
 > Bambi Position
 
 * { Update 1.5-1.95 gamejolt log }
-1. [1.5](https://gamejolt.com/p/update-0-1-5-add-dialogue-supernovae-are-now-playable-only-in-f-h4up3wfn) [ private ]
-2. [1.6](https://gamejolt.com/p/0-1-6-make-insanity-and-furiosity-dialogue-accurate-to-alpha-4-al-fhvwsfxr) [ private ]
-3. [1.95](https://gamejolt.com/p/version-0-1-95-many-thing-i-can-not-remember-28mrpvhr) [ public ]
+1. [1.5](https://gamejolt.com/p/update-0-1-5-add-dialogue-supernovae-are-now-playable-only-in-f-h4up3wfn) [ private archive ]
+2. [1.6](https://gamejolt.com/p/0-1-6-make-insanity-and-furiosity-dialogue-accurate-to-alpha-4-al-fhvwsfxr) [ private archive ]
+3. [1.95](https://gamejolt.com/p/version-0-1-95-many-thing-i-can-not-remember-28mrpvhr) 
