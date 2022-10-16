@@ -15,7 +15,7 @@ furiosity dave
 ***
 
 * old design used in cancelled c2.6 , beta1 ( image will be add )
-1.same as below but have alpha 6 idle face and more vibrant red
+1. same as below but have alpha 6 idle face and more vibrant red
 
 * old design used in c1.95-c2.5 ( image will be add )
 1. edited version of beta 1 with angry face and red dave
