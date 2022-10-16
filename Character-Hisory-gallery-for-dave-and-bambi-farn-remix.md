@@ -1,14 +1,16 @@
 furiosity dave
 ***
 * current design used in beta2-beta2.5 and will be used in 1.0
+1. original sprite base on alpha 6 ( mostly ) 
+2. make by me ( director of this mod ) and sprite part by moldygh
+
 ![](https://github.com/FarnGitHub/just-farn-mod-wiki/blob/main/dave_furiosity_remake.gif)
-1.original sprite base on alpha 6 ( mostly ) and make by me ( director of this mod ) and sprite part by moldygh
 
 ***
 
 * second unused design for beta 2
-![](https://github.com/FarnGitHub/just-farn-mod-wiki/blob/main/dave-furiosity-unused-bi9yxdyu.gif)
 1. unused due to shaky
+![](https://github.com/FarnGitHub/just-farn-mod-wiki/blob/main/dave-furiosity-unused-bi9yxdyu.gif)
 
 ***
 
